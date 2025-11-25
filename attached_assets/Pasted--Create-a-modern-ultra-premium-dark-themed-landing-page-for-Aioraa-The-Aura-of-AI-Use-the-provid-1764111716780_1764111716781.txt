@@ -1,0 +1,103 @@
+"Create a modern, ultra-premium dark-themed landing page for Aioraa – The Aura of AI. Use the provided Aioraa logo exactly as shown in the reference image. The website should feel futuristic, sleek, and highly polished.
+
+Overall Aesthetic
+
+Deep black background (#000 or near-black)
+
+Subtle neon gradients inspired by the logo (purple → aqua → cyan)
+
+Smooth micro-interactions and soft glows
+
+High-contrast, clean typography
+
+Hero Section
+
+Centered Aioraa logo (same style as the image, no changes)
+
+Soft particles floating around the logo
+
+Animated gradient glow behind the logo
+
+Tagline: “The Aura of AI”
+
+Subtext: one-line description like “Experience next-gen intelligence with an elegant touch.”
+
+A call-to-action button with smooth hover effects (e.g., ‘Get Started’, ‘Explore’, etc.)
+
+Navigation Bar
+
+Transparent until scroll
+
+Smooth fade-in on scroll
+
+Menu: Home | Features | About | Contact
+
+Glow effect on hover
+
+Mobile responsive hamburger menu with dark blur background
+
+Features Section
+
+Three or four futuristic cards
+
+Neon outline effect on hover
+
+Iconography matching the logo’s gradient
+
+Smooth fade-up animations
+
+About Aioraa
+
+Two-column layout
+
+Image/logo on left, text on right
+
+Gradient dividers
+
+Subtle animation when content enters viewport
+
+Tech/AI Section
+
+Animated circuit lines (faint) in the background
+
+Floating 3D elements or particle beams
+
+Short text blocks explaining what Aioraa does
+
+Footer
+
+Dark subtle gradient
+
+Glow hover effects on links
+
+Social icons matching the theme
+
+Copyright text: © Aioraa — The Aura of AI
+
+Animation & Interaction Requirements
+
+Particle.js or Three.js style particle effects
+
+Smooth fade-in transitions
+
+Hover glow effects
+
+Parallax scrolling
+
+Logo should have a slight floating or pulsing animation
+
+All transitions must feel premium and minimalist
+
+Technical
+
+Fully responsive (desktop, tablet, mobile)
+
+Clean, modern UI/UX
+
+Uses the same Aioraa logo and color scheme from the image reference
+
+Should look futuristic, elegant, and extremely professional
+
+Goal
+
+Create a landing page that feels like a high-end AI platform — impressive, smooth, futuristic, and visually striking."
