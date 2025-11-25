@@ -4,7 +4,6 @@ import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
-import Logo from "@/components/aioraa/Logo";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -41,10 +40,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link href="/">
           <a className="text-2xl md:text-3xl font-display font-bold tracking-tighter cursor-pointer flex items-center gap-3 group">
-             <div className="w-8 h-8">
-                <Logo className="w-full h-full" />
-             </div>
-             <span className="text-white font-display font-bold tracking-tight">
+             <span className="text-white font-display font-bold tracking-tight hover:text-purple-400 transition-colors duration-300">
                Aioraa
              </span>
           </a>

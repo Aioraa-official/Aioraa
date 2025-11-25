@@ -1,26 +1,18 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import Logo from "@/components/aioraa/Logo";
+import CustomCursor from "@/components/CustomCursor";
 
 export default function Hero() {
   return (
-    <section id="hero" className="relative h-screen w-full overflow-hidden flex items-center justify-center bg-transparent">
+    <section id="hero" className="relative h-screen w-full overflow-hidden flex items-center justify-center bg-transparent cursor-none">
+      <CustomCursor />
       
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4 text-center flex flex-col items-center">
         
         {/* Logo Mark (Recreated SVG) */}
-        <motion.div
-          initial={{ scale: 0, opacity: 0, y: 50 }}
-          animate={{ scale: 1, opacity: 1, y: 0 }}
-          transition={{ duration: 1.5, ease: "backOut" }}
-          className="mb-8 relative w-48 h-48 md:w-64 md:h-64 flex items-center justify-center"
-        >
-            {/* Glow behind logo */}
-            <div className="absolute inset-0 bg-purple-500/20 blur-[60px] rounded-full animate-pulse" />
-            <Logo className="w-full h-full drop-shadow-[0_0_25px_rgba(168,85,247,0.4)]" />
-        </motion.div>
+        {/* Removed Logo as per request */}
 
         {/* Text Branding */}
         <motion.div
