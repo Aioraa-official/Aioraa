@@ -34,7 +34,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="text-2xl md:text-3xl font-serif font-bold text-primary tracking-tighter cursor-pointer">
-            CRIMSON <span className="text-secondary">&</span> GOLD
+            AIORAA
         </Link>
 
         {/* Desktop Nav */}
