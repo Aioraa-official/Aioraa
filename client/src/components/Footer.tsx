@@ -9,7 +9,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <a href="#" className="text-3xl font-serif font-bold text-white tracking-tighter mb-6 block">
-              AIORAA
+              Saniya's Restaurant
             </a>
             <p className="text-gray-400 leading-relaxed mb-6">
               Elevating the dining experience with passion, creativity, and the finest ingredients. Join us for a meal you won't forget.
@@ -90,7 +90,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/10 pt-8 text-center text-gray-500 text-sm">
-          <p>&copy; {new Date().getFullYear()} AIORAA. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Saniya's Restaurant. All rights reserved.</p>
         </div>
       </div>
     </footer>

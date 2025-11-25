@@ -33,8 +33,10 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="text-2xl md:text-3xl font-serif font-bold text-primary tracking-tighter cursor-pointer">
-            AIORAA
+        <Link href="/">
+          <a className="text-2xl md:text-3xl font-serif font-bold text-primary tracking-tighter cursor-pointer">
+            Saniya's Restaurant
+          </a>
         </Link>
 
         {/* Desktop Nav */}
