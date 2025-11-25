@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { motion } from "framer-motion";
+import Logo from "@/components/aioraa/Logo";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -39,10 +40,12 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         {/* Logo */}
         <Link href="/">
-          <a className="text-2xl md:text-3xl font-display font-bold tracking-tighter cursor-pointer flex items-center gap-2 group">
-             <div className="w-8 h-8 rounded-full bg-gradient-to-br from-purple-600 to-cyan-400 group-hover:animate-pulse" />
-             <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 via-cyan-300 to-purple-400 bg-[length:200%_auto] animate-gradient">
-               AIORAA
+          <a className="text-2xl md:text-3xl font-display font-bold tracking-tighter cursor-pointer flex items-center gap-3 group">
+             <div className="w-8 h-8">
+                <Logo className="w-full h-full" />
+             </div>
+             <span className="text-white font-display font-bold tracking-tight">
+               Aioraa
              </span>
           </a>
         </Link>
@@ -56,7 +59,7 @@ export default function Navbar() {
               className="text-sm font-medium text-gray-300 hover:text-white transition-all duration-300 relative group"
             >
               {link.name}
-              <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-gradient-to-r from-purple-500 to-cyan-500 group-hover:w-full transition-all duration-300" />
+              <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-gradient-to-r from-purple-500 to-teal-500 group-hover:w-full transition-all duration-300" />
             </a>
           ))}
           <Button 
@@ -93,7 +96,7 @@ export default function Navbar() {
               {link.name}
             </a>
           ))}
-          <Button className="w-full bg-gradient-to-r from-purple-600 to-cyan-600 text-white rounded-full mt-4">
+          <Button className="w-full bg-gradient-to-r from-purple-600 to-teal-600 text-white rounded-full mt-4">
             Get Started
           </Button>
         </motion.div>
