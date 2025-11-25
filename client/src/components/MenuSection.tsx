@@ -10,6 +10,12 @@ import burgerImg from "@assets/generated_images/gourmet_beef_burger_on_dark_back
 import pastaImg from "@assets/generated_images/delicious_tomato_basil_pasta.png";
 import saladImg from "@assets/generated_images/fresh_garden_salad_in_black_bowl.png";
 import salmonImg from "@assets/generated_images/pan-seared_salmon_with_asparagus.png";
+import friesImg from "@assets/generated_images/crispy_golden_french_fries.png";
+import momosImg from "@assets/generated_images/steamed_momos_dumplings.png";
+import tikkaImg from "@assets/generated_images/chicken_tikka_skewers.png";
+import cakeImg from "@assets/generated_images/decadent_chocolate_cake_slice.png";
+import iceCreamImg from "@assets/generated_images/gourmet_vanilla_bean_ice_cream.png";
+import coffeeImg from "@assets/generated_images/iced_cold_coffee_with_cream.png";
 
 const MENU_ITEMS = {
   starters: [
@@ -36,6 +42,30 @@ const MENU_ITEMS = {
       price: "$22",
       image: "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&q=80&w=800",
       tags: ["Signature"],
+    },
+    {
+      id: 9,
+      name: "Golden Fries",
+      description: "Crispy french fries tossed in sea salt, served with house ketchup.",
+      price: "$8",
+      image: friesImg,
+      tags: ["Crispy", "V"],
+    },
+    {
+      id: 10,
+      name: "Steamed Momos",
+      description: "Delicate vegetable dumplings served with spicy red chutney.",
+      price: "$10",
+      image: momosImg,
+      tags: ["Spicy", "V"],
+    },
+    {
+      id: 11,
+      name: "Chicken Tikka",
+      description: "Char-grilled chicken skewers marinated in yogurt and spices.",
+      price: "$16",
+      image: tikkaImg,
+      tags: ["Tandoori"],
     },
   ],
   mains: [
@@ -81,11 +111,35 @@ const MENU_ITEMS = {
       image: "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&q=80&w=800",
       tags: ["Tangy"],
     },
+    {
+      id: 12,
+      name: "Decadent Chocolate Cake",
+      description: "Rich multi-layered chocolate cake with dark chocolate ganache.",
+      price: "$12",
+      image: cakeImg,
+      tags: ["Indulgent"],
+    },
+    {
+      id: 13,
+      name: "Vanilla Bean Ice Cream",
+      description: "House-made vanilla bean ice cream with caramel drizzle.",
+      price: "$9",
+      image: iceCreamImg,
+      tags: ["Classic"],
+    },
+    {
+      id: 14,
+      name: "Iced Cold Coffee",
+      description: "Chilled espresso with milk, cream, and a scoop of vanilla.",
+      price: "$8",
+      image: coffeeImg,
+      tags: ["Refreshing"],
+    },
   ],
 };
 
 export default function MenuSection() {
-  const [activeTab, setActiveTab] = useState("mains");
+  const [activeTab, setActiveTab] = useState("starters"); // Changed default to show new items first
 
   return (
     <section id="menu" className="py-24 bg-background relative">
@@ -96,14 +150,14 @@ export default function MenuSection() {
           <div className="w-24 h-1 bg-primary mx-auto mt-6" />
         </div>
 
-        <Tabs defaultValue="mains" className="w-full max-w-5xl mx-auto" onValueChange={setActiveTab}>
+        <Tabs defaultValue="starters" className="w-full max-w-6xl mx-auto" onValueChange={setActiveTab}>
           <div className="flex justify-center mb-12">
-            <TabsList className="bg-transparent border-b border-border w-full justify-center h-auto p-0 gap-8">
+            <TabsList className="bg-transparent border-b border-border w-full justify-center h-auto p-0 gap-8 overflow-x-auto flex-nowrap px-4 md:px-0">
               {Object.keys(MENU_ITEMS).map((category) => (
                 <TabsTrigger
                   key={category}
                   value={category}
-                  className="bg-transparent border-b-2 border-transparent data-[state=active]:border-primary data-[state=active]:text-primary text-muted-foreground text-lg uppercase tracking-widest rounded-none px-4 py-4 transition-all"
+                  className="bg-transparent border-b-2 border-transparent data-[state=active]:border-primary data-[state=active]:text-primary text-muted-foreground text-lg uppercase tracking-widest rounded-none px-4 py-4 transition-all shrink-0"
                 >
                   {category}
                 </TabsTrigger>
