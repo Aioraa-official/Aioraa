@@ -37,15 +37,36 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4 text-center flex flex-col items-center">
+        
+        {/* Logo Mark */}
         <motion.div
-          initial={{ scale: 0.8, opacity: 0 }}
-          animate={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 1, ease: "easeOut" }}
-          className="mb-8 relative"
+          initial={{ scale: 0, opacity: 0, rotate: -180 }}
+          animate={{ scale: 1, opacity: 1, rotate: 0 }}
+          transition={{ duration: 1.2, ease: "circOut" }}
+          className="mb-8 relative w-32 h-32 md:w-40 md:h-40 flex items-center justify-center"
         >
-          <div className="absolute inset-0 bg-gradient-to-r from-purple-600 to-cyan-400 blur-2xl opacity-30 rounded-full" />
-          <h1 className="text-7xl md:text-9xl font-display font-bold tracking-tighter relative z-10">
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 via-cyan-300 to-purple-400 bg-[length:200%_auto] animate-gradient">
+            {/* Outer Glow */}
+            <div className="absolute inset-0 bg-purple-500/30 blur-3xl rounded-full animate-pulse" />
+            
+            {/* Rings */}
+            <div className="absolute inset-0 border border-purple-500/50 rounded-full animate-[spin_10s_linear_infinite]" />
+            <div className="absolute inset-2 border border-cyan-500/40 rounded-full animate-[spin_15s_linear_infinite_reverse]" />
+            <div className="absolute inset-8 border-2 border-white/10 rounded-full" />
+            
+            {/* Inner Core */}
+            <div className="absolute inset-0 flex items-center justify-center">
+                <Sparkles className="w-12 h-12 text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.8)] animate-pulse" />
+            </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ scale: 0.9, opacity: 0, y: 20 }}
+          animate={{ scale: 1, opacity: 1, y: 0 }}
+          transition={{ duration: 1, ease: "easeOut", delay: 0.3 }}
+          className="mb-6 relative"
+        >
+          <h1 className="text-6xl md:text-8xl lg:text-9xl font-display font-bold tracking-tighter relative z-10">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 via-cyan-300 to-purple-400 bg-[length:200%_auto] animate-gradient drop-shadow-2xl">
               AIORAA
             </span>
           </h1>

@@ -98,6 +98,6 @@ export default function Navbar() {
           </Button>
         </motion.div>
       )}
-    </nav>
+    </motion.nav>
   );
 }
