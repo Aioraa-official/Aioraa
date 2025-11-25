@@ -9,6 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import burgerImg from "@assets/generated_images/gourmet_beef_burger_on_dark_background.png";
 import pastaImg from "@assets/generated_images/delicious_tomato_basil_pasta.png";
 import saladImg from "@assets/generated_images/fresh_garden_salad_in_black_bowl.png";
+import salmonImg from "@assets/generated_images/pan-seared_salmon_with_asparagus.png";
 
 const MENU_ITEMS = {
   starters: [
@@ -59,7 +60,7 @@ const MENU_ITEMS = {
       name: "Pan-Seared Salmon",
       description: "Atlantic salmon, asparagus, lemon butter sauce.",
       price: "$28",
-      image: "https://images.unsplash.com/photo-1467003909585-2f8a7270028d?auto=format&fit=crop&q=80&w=800",
+      image: salmonImg,
       tags: ["GF"],
     },
   ],
